@@ -3,6 +3,15 @@
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+
+- Documentation is now English-only (the short Indonesian summary in the
+  README was removed).
+- Publisher branding set to **130y.tech** (README footer, LICENSE
+  copyright).
+
 ## [0.1.0] — 2026-11-30
 
 ### Added

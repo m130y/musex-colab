@@ -32,7 +32,6 @@
   <li><a href="#-roadmap">Roadmap</a></li>
   <li><a href="#-contributing">Contributing</a></li>
   <li><a href="#-license">License</a></li>
-  <li><a href="#-bahasa-indonesia-singkat">Bahasa Indonesia (singkat)</a></li>
 </ol>
 </details>
 
@@ -234,9 +233,13 @@ Released under the [MIT License](LICENSE). This project is not affiliated with G
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## 🇮🇩 Bahasa Indonesia (singkat)
+---
 
-Repo ini mendokumentasikan setup yang **terverifikasi jalan**: AI agent (Muse) menjalankan CLI resmi Google Colab untuk menyewa GPU Tesla T4 gratis — termasuk perbaikan bug `411` di CLI 0.8.0, benchmark terukur (LLM 7B ±13–16 tok/s, Whisper RTF 0,446, SDXL ±33 dtk/gambar), dan PoC menyajikan LLM dari Colab sebagai API OpenAI-compatible ber-API-key lewat vLLM + tunnel. Baca bagian *Security & Colab ToS* sebelum meniru pola serving-nya: ini pola per-sesi untuk eksperimen, bukan hosting produksi.
+<div align="center">
+
+Maintained by **130y.tech**
+
+</div>
 
 <!-- Reference-style links -->
 [badge-cli]: https://img.shields.io/badge/google--colab--cli-0.8.0-4285F4?style=for-the-badge&logo=googlecolab&logoColor=white
