@@ -1,0 +1,39 @@
+# --- Secrets: NEVER commit credentials (see SECURITY.md) ---
+*.key
+*.pem
+api-key.txt
+*api-key*
+token.json
+credentials*.json
+.env
+.env.*
+!.env.example
+
+# --- Colab CLI local state ---
+.config/colab-cli/
+sessions.json
+colab.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Misc ---
+*.log
+/tmp/
