@@ -118,6 +118,14 @@ colab run --gpu T4 your_script.py
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
+## 🎬 Live Demo
+
+![Terminal demo: colab run provisions a Tesla T4, runs a PyTorch script, and tears the session down](assets/demo.gif)
+
+*One command — `colab run --gpu T4 demo_gpu.py` — provisions a free-tier Tesla T4, runs the script, and stops the session automatically. Real captured terminal output (1 Dec 2026), not a mockup.*
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
 ## 📊 Benchmarks (measured, not marketing)
 
 Measured live on a **free-tier Tesla T4** (15,360 MiB, driver 580.82, CUDA 13.0, PyTorch 2.14.1+cu130, 2 CPU cores), 30 Nov 2026. Full methodology and caveats: [`docs/benchmarks.md`](docs/benchmarks.md).
