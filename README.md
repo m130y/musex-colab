@@ -194,12 +194,25 @@ Full recipe, pitfalls, and lessons (including: *verify your gateway's "trial" in
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
+## 🛡️ Session Guard (`colab_guard.py`)
+
+Free sessions left running burn compute units silently. `colab_guard.py` lists your account's assignments — the source of truth, never the laggy CU meter — and flags any whose endpoint is **not tracked by a local `colab-cli` session** (orphan candidates). It is dry-run by default: nothing is terminated without `--kill-orphans`, each termination asks first (unless `--yes`), and the result is verified by re-listing afterwards.
+
+```bash
+PY=~/.local/share/uv/tools/google-colab-cli/bin/python
+$PY colab_guard.py                    # list + flag orphans (terminates nothing)
+$PY colab_guard.py --kill-orphans     # terminate orphans, confirming each
+```
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
 ## 📂 Repository Layout
 
 ```text
 .
 ├── README.md                  # you are here
 ├── SKILL.md                   # agent skill: Colab GPU operator rules
+├── colab_guard.py             # list assignments, flag & terminate orphan sessions
 ├── fix/
 │   ├── patch_411.py           # idempotent patch for the 411 bug
 │   ├── setup.sh               # one-command install/repair (patch + wrapper)
